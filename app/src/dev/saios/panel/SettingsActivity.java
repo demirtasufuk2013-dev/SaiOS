@@ -1597,7 +1597,7 @@ public final class SettingsActivity extends Activity {
                     getString(R.string.settings_dynamic_island_always)};
             String[] islandModes = {"off", "activities", "always"};
             int islandNow = Math.max(0, java.util.Arrays.asList(islandModes)
-                    .indexOf(panelPrefs.getString(Kernel.DYNAMIC_ISLAND, "off")));
+                    .indexOf(panelPrefs.getString(Kernel.DYNAMIC_ISLAND, "always")));
             LinearLayout islandGroup = group(null);
             row(islandGroup, islandLabel, islands[islandNow], v -> {
                 ui.choose(islandLabel, islands, islandNow, which -> {
