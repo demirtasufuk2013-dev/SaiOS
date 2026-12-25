@@ -57,7 +57,7 @@ final class Ui {
         info = ThemePrefs.info(a);
         warn = a.getColor(R.color.warn);
         error = a.getColor(R.color.error);
-        radius = dp(16);
+        radius = dp(24);
         rowHeight = dp(56);
     }
 

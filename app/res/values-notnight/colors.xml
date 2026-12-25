@@ -2,14 +2,14 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <resources>
     <!-- Light counterpart of the v0.1 minimalist palette. ThemePrefs forces this for LIGHT mode. -->
-    <color name="bg">#FFFFFFFF</color>
-    <color name="card">#FFF2F2F4</color>
+    <color name="bg">#FFF7F6FF</color>
+    <color name="card">#FFECEAFB</color>
     <color name="line">#FFE0E0E4</color>
     <color name="text_primary">#FF111113</color>
     <color name="text_secondary">#FF636369</color>
-    <color name="accent">#FF1E8E5A</color>
-    <color name="ok">#FF1E8E5A</color>
-    <color name="info">#FF1E8E5A</color>
+    <color name="accent">#FF5B46E0</color>
+    <color name="ok">#FF5B46E0</color>
+    <color name="info">#FF5B46E0</color>
     <color name="warn">#FFB36B00</color>
     <color name="error">#FFD93025</color>
 
