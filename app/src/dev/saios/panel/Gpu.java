@@ -865,7 +865,7 @@ final class Gpu {
             android.content.SharedPreferences prefs = c.getSharedPreferences("panel", Context.MODE_PRIVATE);
             String saved = prefs.getString(PREF, null);
             if (saved == null) return prefs.getBoolean(LEGACY_CAP_60, false)
-                    || String.valueOf(android.os.Build.MODEL).startsWith("SM-G991B") ? HZ60 : AUTO;
+                    || String.valueOf(android.os.Build.MODEL).matches("SM-(G991B|S901B)") ? HZ60 : AUTO;
             try { return valueOf(saved); }
             catch (IllegalArgumentException e) { return AUTO; }
         }

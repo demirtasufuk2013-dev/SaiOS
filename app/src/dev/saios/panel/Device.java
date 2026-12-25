@@ -220,8 +220,15 @@ enum Device {
         }
         boolean immersive = c.getSharedPreferences(PhoneDisplay.PREFS, Context.MODE_PRIVATE)
                 .getBoolean(PhoneDisplay.IMMERSIVE, false);
-        return new PhoneDisplay(points, quality, power != null && power.isPowerSaveMode(),
+        return new PhoneDisplay(points, quality, power != null && power.isPowerSaveMode() || lowMemory(c),
                 Math.min(w, h), longSide, navigation, immersive);
+    }
+
+    /** Automatic quality draws at 2x when Android has little memory free as iOS starts. */
+    private static boolean lowMemory(Context c) {
+        android.app.ActivityManager.MemoryInfo info = new android.app.ActivityManager.MemoryInfo();
+        c.getSystemService(android.app.ActivityManager.class).getMemoryInfo(info);
+        return info.availMem < 2500L * 1024 * 1024;
     }
 
     /** The persistent navigation bar in physical pixels, independent of transient visibility. */
